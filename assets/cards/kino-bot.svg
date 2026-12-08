@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="420" height="180" viewBox="0 0 420 180">
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#1a1230"/><stop offset="1" stop-color="#2a1747"/></linearGradient>
+<linearGradient id="bd" x1="0" x2="1"><stop offset="0" stop-color="#a78bfa"/><stop offset="1" stop-color="#ff9ccf" stop-opacity=".3"/></linearGradient></defs>
+<style>.t{font-family:'Segoe UI','Hiragino Sans','Noto Sans JP','Yu Gothic',Arial,sans-serif} @keyframes sh{0%{transform:translateX(-460px)}60%,100%{transform:translateX(460px)}} .shine{animation:sh 5s ease-in-out infinite}</style>
+<clipPath id="c"><rect x="1" y="1" width="418" height="178" rx="16"/></clipPath>
+<g clip-path="url(#c)"><rect width="420" height="180" fill="url(#bg)"/>
+<text x="398" y="150" text-anchor="end" class="t" font-size="86" font-weight="700" fill="#a78bfa" fill-opacity=".08">映画</text>
+<rect class="shine" x="0" y="0" width="80" height="180" fill="#fff" fill-opacity=".05" transform="skewX(-20)"/></g>
+<rect x="1" y="1" width="418" height="178" rx="16" fill="none" stroke="url(#bd)" stroke-width="2"/>
+<circle cx="32" cy="38" r="7" fill="#a78bfa"/><circle cx="32" cy="38" r="12" fill="#a78bfa" fill-opacity=".2"/>
+<text x="52" y="45" class="t" font-size="21" font-weight="700" fill="#fff">Kino Bot</text>
+<text x="396" y="44" text-anchor="end" class="t" font-size="15" fill="#a78bfa">映画</text>
+<text x="24" y="84" class="t" font-size="14.5" fill="#efe6ff">Kod orqali kino tarqatuvchi bot</text>
+<text x="24" y="108" class="t" font-size="13" fill="#b9a9d9">Majburiy obuna, reklama va admin panel</text>
+<rect x="24" y="138" width="90" height="24" rx="12" fill="#a78bfa" fill-opacity=".15" stroke="#a78bfa" stroke-opacity=".6"/><text x="69" y="154" text-anchor="middle" class="t" font-size="12" fill="#a78bfa">aiogram 3</text><rect x="122.39999999999999" y="138" width="98" height="24" rx="12" fill="#a78bfa" fill-opacity=".15" stroke="#a78bfa" stroke-opacity=".6"/><text x="171" y="154" text-anchor="middle" class="t" font-size="12" fill="#a78bfa">PostgreSQL</text>
+<circle cx="238" cy="150" r="5" fill="#3572A5"/><text x="248" y="154" class="t" font-size="12" fill="#b9a9d9">Python</text>
+</svg>

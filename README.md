@@ -1,99 +1,76 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f0c29,50:302b63,100:24243e&height=220&section=header&text=Yorukiri&fontSize=70&fontColor=ffffff&fontAlignY=38&desc=Cyber%20Security%20%E2%80%A2%20Python%20Backend%20%E2%80%A2%20Telegram%20Bots&descAlignY=60&descSize=18&animation=fadeIn" width="100%" alt="header" />
+<img src="assets/banner.svg" width="100%" alt="Yorukiri" />
 
 <a href="https://github.com/yoruk1ri">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=800&color=A78BFA&center=true&vCenter=true&width=600&lines=Kiberxavfsizlik+bilan+shug'ullanaman+%F0%9F%94%90;Django+backend+yozaman+%F0%9F%8C%90;Telegram+botlar+yarataman+%F0%9F%A4%96;G'oyadan+deploygacha+%F0%9F%9A%80" alt="typing" />
+  <img src="https://readme-typing-svg.demolab.com?font=Noto+Sans+JP&weight=600&size=22&duration=2800&pause=900&color=FF9CCF&center=true&vCenter=true&width=640&lines=%E3%81%93%E3%82%93%E3%81%AB%E3%81%A1%E3%81%AF!+Men+Yorukiri+%E2%9C%A6;Kiberxavfsizlik+bilan+shug'ullanaman+%F0%9F%94%90;Django+backend+va+Telegram+botlar+%F0%9F%A4%96;G'oyadan+deploygacha+%E2%80%94+o'zim+%F0%9F%8C%B8" alt="typing" />
 </a>
 
 <br/>
 
-![Location](https://img.shields.io/badge/Toshkent-O'zbekiston-A78BFA?style=for-the-badge&logo=googlemaps&logoColor=white&labelColor=1a1b27)
-![Profile views](https://komarev.com/ghpvc/?username=yoruk1ri&label=Ko'rishlar&color=A78BFA&style=for-the-badge&labelColor=1a1b27)
-[![Followers](https://img.shields.io/github/followers/yoruk1ri?label=Kuzatuvchilar&style=for-the-badge&color=A78BFA&logo=github&labelColor=1a1b27)](https://github.com/yoruk1ri?tab=followers)
+![Location](https://img.shields.io/badge/📍_Toshkent-O'zbekiston-ff9ccf?style=for-the-badge&labelColor=1a1230)
+![Profile views](https://komarev.com/ghpvc/?username=yoruk1ri&label=訪問者&color=ff9ccf&style=for-the-badge&labelColor=1a1230)
+[![Followers](https://img.shields.io/github/followers/yoruk1ri?label=Kuzatuvchilar&style=for-the-badge&color=a78bfa&logo=github&labelColor=1a1230)](https://github.com/yoruk1ri?tab=followers)
 
 </div>
 
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%">
+<img src="assets/divider.svg" width="100%" />
 
-## 👨‍💻 Men haqimda
-
-<img align="right" width="320" src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" alt="coding" />
+## 🌸 自己紹介 · Men haqimda
 
 ```python
 class Yorukiri:
-    location   = "Toshkent, O'zbekiston"
-    role       = ["Cyber Security", "Python Backend", "Bot Developer"]
-    stack      = {
+    location = "Toshkent, O'zbekiston 🇺🇿"
+    roles    = ["Cyber Security", "Python Backend", "Bot Developer"]
+    stack    = {
         "backend":  ["Python", "Django", "aiogram", "PostgreSQL", "SQLite"],
         "frontend": ["HTML", "CSS", "JavaScript", "TypeScript", "Bootstrap"],
-        "devops":   ["Docker", "Git", "Linux", "Railway", "Fly.io"],
+        "devops":   ["Docker", "Git", "Linux", "VPS"],
         "design":   ["3ds Max"],
     }
-    learning   = "Kiberxavfsizlikni chuqurroq"
-    motto      = "G'oyadan deploygacha — o'zim"
+    learning = "Kiberxavfsizlikni chuqurroq 🔐"
+    motto    = "G'oyadan deploygacha — o'zim ✦"
 ```
 
-- 🔐 Kiberxavfsizlik va zaifliklarni tahlil qilish
-- 🤖 Telegram botlar va avtomatlashtirish
-- 🌐 Django backend va API loyihalash
-- 🏠 3D vizualizatsiya va interyer dizayn
+<img src="assets/divider.svg" width="100%" />
 
-<br clear="right"/>
-
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%">
-
-## 🛠 Texnologiyalar
+## ⚔️ 技術 · Texnologiyalar
 
 <div align="center">
 
 <img src="https://skillicons.dev/icons?i=python,django,postgres,sqlite,html,css,js,ts,bootstrap&theme=dark&perline=9" alt="skills" />
 <br/><br/>
-<img src="https://skillicons.dev/icons?i=docker,git,github,linux,vscode,pycharm,figma&theme=dark&perline=9" alt="tools" />
+<img src="https://skillicons.dev/icons?i=docker,git,github,linux,nginx,vscode,pycharm,figma&theme=dark&perline=9" alt="tools" />
 
 </div>
 
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%">
+<img src="assets/divider.svg" width="100%" />
 
-## 🚀 Loyihalar
+## 🏯 作品 · Loyihalar
 
 <div align="center">
 
-<a href="https://github.com/yoruk1ri/interior-designer">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=yoruk1ri&repo=interior-designer&theme=tokyonight&hide_border=true&border_radius=12" alt="interior-designer" />
-</a>
-<a href="https://github.com/yoruk1ri/savdo-bot">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=yoruk1ri&repo=savdo-bot&theme=tokyonight&hide_border=true&border_radius=12" alt="savdo-bot" />
-</a>
+<a href="https://github.com/yoruk1ri/e-test-uz"><img src="assets/cards/e-test-uz.svg" width="49%" alt="e-test.uz" /></a>
+<a href="https://github.com/yoruk1ri/kino-bot"><img src="assets/cards/kino-bot.svg" width="49%" alt="kino-bot" /></a>
+<a href="https://github.com/yoruk1ri/interior-designer"><img src="assets/cards/interior-designer.svg" width="49%" alt="interior-designer" /></a>
+<a href="https://github.com/yoruk1ri/savdo-bot"><img src="assets/cards/savdo-bot.svg" width="49%" alt="savdo-bot" /></a>
+<a href="https://github.com/yoruk1ri/savebot"><img src="assets/cards/savebot.svg" width="49%" alt="savebot" /></a>
+<a href="https://github.com/yoruk1ri/mcbot"><img src="assets/cards/mcbot.svg" width="49%" alt="mcbot" /></a>
 
 </div>
 
-<br/>
+<img src="assets/divider.svg" width="100%" />
 
-| | Loyiha | Tavsif | Stack |
-|:-:|---|---|---|
-| 🔒 | **e-test.uz** | O'qituvchilar uchun test platformasi: AI bilan savol yaratish, jonli o'yin, Payme to'lovlari | `Django` `Gemini` `Docker` |
-| 🔒 | **kino-bot** | Kod orqali kino tarqatuvchi bot, majburiy obuna va admin panel bilan | `aiogram 3` `PostgreSQL` |
-| 🔒 | **savebot** | Instagram, Pinterest va YouTube'dan media yuklovchi bot | `python-telegram-bot` `yt-dlp` |
-| 🔒 | **mcbot** | Minecraft server whitelist boti — RCON orqali avtomatik qo'shish | `aiogram 3` `RCON` |
-
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%">
-
-## 📊 GitHub statistikasi
+## 🌙 統計 · Faollik
 
 <div align="center">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=yoruk1ri&show_icons=true&theme=tokyonight&hide_border=true&border_radius=12&count_private=true&include_all_commits=true&rank_icon=github" alt="stats" />
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=yoruk1ri&layout=compact&theme=tokyonight&hide_border=true&border_radius=12&langs_count=6" alt="languages" />
-
-<img src="https://streak-stats.demolab.com?user=yoruk1ri&theme=tokyonight&hide_border=true&border_radius=12&date_format=j%20M%5B%20Y%5D" alt="streak" />
-
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=yoruk1ri&theme=tokyo-night&hide_border=true&area=true&radius=12" alt="activity graph" />
+<img src="https://streak-stats.demolab.com?user=yoruk1ri&hide_border=true&border_radius=16&background=1A1230&ring=FF9CCF&fire=FF9CCF&currStreakNum=FFFFFF&sideNums=FFFFFF&currStreakLabel=FF9CCF&sideLabels=C8B6FF&dates=B9A9D9&stroke=3A2A5C" alt="streak" />
 
 </div>
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:24243e,50:302b63,100:0f0c29&height=120&section=footer" width="100%" alt="footer" />
+<img src="assets/footer.svg" width="100%" alt="footer" />
 
 </div>
